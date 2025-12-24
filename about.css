@@ -1,0 +1,130 @@
+/* Basic Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8d7e4; /* Soft pink background */
+    color: #333333;
+}
+
+/* Navbar Styling */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff; /* White navbar */
+    padding: 15px 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #d14c82; /* L'Oréal Pink */
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+}
+
+.nav-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #d14c82; /* L'Oréal Pink */
+    font-weight: 500;
+    transition: color 0.3s;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+    background-color: #a23d6d; /* Darker Pink */
+}
+
+.nav-links button {
+    margin-left: 20px;
+    padding: 10px 20px;
+    background-color: #d14c82; /* L'Oréal Pink */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.nav-links button:hover {
+    background-color: #a23d6d; /* Darker Pink */
+}
+
+/* About Us Section */
+.about-us {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #f8d7e4; /* Soft Pink Background */
+}
+
+.about-us h1 {
+    font-size: 2.5rem;
+    color: #d14c82; /* L'Oréal Pink */
+    margin-bottom: 20px;
+}
+
+.about-us h2 {
+    font-size: 2rem;
+    color: #d14c82; /* L'Oréal Pink */
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.about-us p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    line-height: 1.7;
+    color: #333333;
+}
+
+.about-us ul {
+    list-style: none;
+    margin-left: 20px;
+}
+
+.about-us ul li {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #333333;
+}
+
+.about-us strong {
+    color: #d14c82; /* L'Oréal Pink */
+}
+
+@media (max-width: 768px) {
+    .about-us {
+        padding: 20px 10px;
+    }
+
+    .about-us h1 {
+        font-size: 2rem;
+    }
+
+    .about-us h2 {
+        font-size: 1.5rem;
+    }
+
+    .about-us p {
+        font-size: 16px;
+    }
+
+    .about-us ul li {
+        font-size: 16px;
+    }
+}

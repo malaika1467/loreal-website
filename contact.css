@@ -1,0 +1,162 @@
+/* Basic Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8d7e4; /* Soft pink background */
+    color: #333333;
+}
+
+/* Navbar Styling */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff; /* White navbar */
+    padding: 15px 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #d14c82; /* L'Oréal Pink */
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+}
+
+.nav-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #d14c82; /* L'Oréal Pink */
+    font-weight: 500;
+    transition: color 0.3s;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+    background-color: #a23d6d; /* Darker Pink */
+}
+
+/* Contact Us Section */
+.contact-us {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #f8d7e4; /* Soft Pink Background */
+}
+
+.contact-us h1 {
+    font-size: 2.5rem;
+    color: #d14c82; /* L'Oréal Pink */
+    margin-bottom: 20px;
+}
+
+.contact-us p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    line-height: 1.7;
+    color: #333333;
+}
+
+.contact-us h2 {
+    font-size: 2rem;
+    color: #d14c82; /* L'Oréal Pink */
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+/* Contact Form Styling */
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form .form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.contact-form label {
+    display: block;
+    font-weight: bold;
+    color: #333;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contact-form button {
+    padding: 10px 20px;
+    background-color: #d14c82; /* L'Oréal Pink */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #a23d6d; /* Darker Pink on hover */
+}
+
+/* Contact Info Section */
+.contact-info {
+    margin-top: 40px;
+}
+
+.contact-info p {
+    font-size: 18px;
+    color: #333;
+}
+
+.contact-info strong {
+    color: #d14c82; /* L'Oréal Pink */
+}
+
+/* Map Section */
+.map iframe {
+    margin-top: 30px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 600px;
+    height: 400px;
+}
+
+/* Form Message Styles */
+.form-message {
+    font-size: 16px;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.success {
+    background-color: #d4edda; /* Green for success */
+    color: #155724;
+}
+
+.error {
+    background-color: #f8d7da; /* Red for error */
+    color: #721c24;
+}

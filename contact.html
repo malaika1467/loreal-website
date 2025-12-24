@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us -  Loreal</title>
+    <link rel="stylesheet" href="contact.css"> <!-- Link to your CSS file -->
+    <script defer src="contact.js"></script> <!-- Link to your JavaScript file -->
+</head>
+<body>
+    <!-- Navbar Section -->
+    <nav>
+        <div class="logo"> Loreal</div>
+        <div class="nav-links">
+            <a href="code.html">Home</a>
+            <a href="product.html">Products</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Contact Us Section -->
+    <section class="contact-us">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>We would love to hear from you! Whether you have a question, feedback, or just want to connect, feel free to reach out.</p>
+
+            <h2>Get In Touch</h2>
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" required placeholder="Your Name">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required placeholder="Your Email">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" required placeholder="Your Message"></textarea>
+                </div>
+
+                <button type="submit">Submit</button>
+            </form>
+
+            <!-- Success/Error message -->
+            <div id="formMessage" class="form-message"></div>
+
+            <h2>Our Location</h2>
+            <p>You can also visit us at our headquarters or reach out through the following contact details:</p>
+
+            <div class="contact-info">
+                <p><strong>Address:</strong> L'Oréal Pakistan (Pvt) Ltd,
+                    Plot 39, Sector 15, Korangi Industrial Area,
+                    Karachi, Pakistan.</p>
+                <p><strong>Phone:</strong>+92 21 111 204 204</p>
+                <p><strong>Email:</strong> contact@loreal.com</p>
+            </div>
+
+            <!-- Optional: You can add a Google Map iframe here for location -->
+            <div class="map">
+                <!-- Example iframe for Google Maps -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2625.504317198489!2d2.292292115674022!3d48.85884497928797!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e671d681b2d999%3A0x6b2d37065f5b808!2sEiffel%20Tower!5e0!3m2!1sen!2suk!4v1647439946767!5m2!1sen!2suk" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

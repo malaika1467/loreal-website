@@ -1,0 +1,237 @@
+/* Basic Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8d7e4; /* Soft blush pink background */
+    color: #333333; /* Dark gray text for readability */
+}
+
+/* Navbar Styling */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff; /* White background for navbar */
+    padding: 15px 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #d14c82; /* Dark pink color for the logo */
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+}
+
+.nav-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #d14c82; /* Dark pink links */
+    font-weight: 500;
+    transition: color 0.3s;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+    background-color: #a23d6d; /* Darker pink on hover */
+}
+
+.nav-links button {
+    margin-left: 20px;
+    padding: 10px 20px;
+    background-color: #d14c82; /* Dark pink for buttons */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.nav-links button:hover {
+    background-color: #a23d6d; /* Deeper pink on hover */
+}
+
+/* Home Section */
+#home {
+    text-align: center;
+    padding: 50px 0;
+    background-color: #ffffff;
+}
+
+#home p {
+    font-size: 1.2rem;
+    color: #716262;
+}
+
+/* Products Section */
+#products {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #f8d7e4;
+}
+
+#products h2 {
+    font-size: 2rem;
+    color: #d14c82;
+    margin-bottom: 30px;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.product {
+    position: relative;
+    width: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.product img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.product:hover img {
+    transform: scale(1.1); /* Zoom effect on hover */
+}
+
+.product-details {
+    padding: 15px;
+    background-color: #ffffff;
+}
+
+.product h3 {
+    font-size: 1.3rem;
+    color: #d14c82;
+    margin-bottom: 10px;
+}
+
+.product p {
+    color: #666666;
+}
+
+.shop-now {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #d14c82;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.shop-now:hover {
+    background-color: #a23d6d; /* Darker pink on hover */
+}
+
+/* Form Styling */
+.form-popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #ffffff; /* White background for forms */
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    width: 300px;
+}
+
+.form-popup input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f7f7f7; /* Light gray background for input fields */
+}
+
+.form-popup button {
+    width: 100%;
+    padding: 10px;
+    background-color: #d14c82; /* Dark pink for buttons */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.form-popup button:hover {
+    background-color: #a23d6d; /* Darker pink on hover */
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #333333; /* Dark gray color for close button */
+}
+
+h2 {
+    color: #d14c82; /* Dark pink for heading */
+    text-align: center;
+    margin-bottom: 20px;
+
+}
+#home h1 {
+    font-size: 2.5rem;
+    color: #d14c82;
+}
+ 
+
+
+ /* General Reset */
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+}
+
+#home {
+    text-align: center;
+    padding: 100px;
+    opacity: 0;  /* Initially invisible */
+    animation: slideIn 2s ease-out forwards; /* Applying animation */
+}
+
+/* Keyframes for slide-in animation */
+@keyframes slideIn {
+    0% {
+        opacity: 0;  /* Initially invisible */
+        transform: translateY(50px);  /* Start 50px below */
+    }
+    100% {
+        opacity: 1;  /* Fully visible */
+        transform: translateY(0);  /* Move to original position */
+    }
+}
+
+ 
